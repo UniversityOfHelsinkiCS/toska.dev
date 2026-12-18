@@ -653,6 +653,10 @@
     "joinDate": {
       "month": 2,
       "year": 2026
+    },
+    "exitDate": {
+      "month": 12,
+      "year": 2026
     }
   },
   {
