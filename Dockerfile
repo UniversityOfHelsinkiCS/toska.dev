@@ -1,4 +1,4 @@
-FROM node:24 AS build-stage
+FROM node:26 AS build-stage
 
 ENV TZ="Europe/Helsinki"
 
